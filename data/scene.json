@@ -1,0 +1,147 @@
+{
+  "caps": {
+    "value": [
+      1.5,
+      1
+    ],
+    "policy": [
+      0.8,
+      0.5
+    ]
+  },
+  "maxActiveSteps": 4,
+  "wireScalars": 18,
+  "segments": [
+    {
+      "episode": "e1",
+      "first": 0,
+      "version": 1,
+      "rows": [
+        [
+          1,
+          0.9,
+          -3,
+          -2,
+          0.1
+        ],
+        [
+          0,
+          0.9,
+          -740,
+          0,
+          0.2
+        ]
+      ],
+      "boundary": "timeout",
+      "bootstrap": [
+        2,
+        0.4,
+        "v6"
+      ]
+    },
+    {
+      "episode": "e1",
+      "first": 2,
+      "version": 2,
+      "rows": [
+        [
+          3,
+          0,
+          -1,
+          -2,
+          0.6
+        ],
+        [
+          2,
+          0.9,
+          -2,
+          -2,
+          0.7
+        ]
+      ],
+      "boundary": "terminal",
+      "critic": "v7"
+    },
+    {
+      "episode": "e2",
+      "first": 0,
+      "version": 1,
+      "rows": [
+        [
+          0,
+          0.6,
+          -30,
+          -90,
+          -0.2
+        ],
+        [
+          0.8,
+          1,
+          null,
+          -5,
+          0.1
+        ]
+      ],
+      "boundary": "timeout",
+      "bootstrap": [
+        2,
+        0.1,
+        "v6"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "episode": "e1",
+      "first": 0,
+      "version": 2,
+      "boundary": "link",
+      "bootstrap": null,
+      "critic": "v7"
+    },
+    {
+      "episode": "e1",
+      "first": 2,
+      "version": 3,
+      "terminalAt": 2,
+      "values": [
+        0.7
+      ]
+    },
+    {
+      "episode": "e2",
+      "first": 0,
+      "version": 2,
+      "behaviorFix": [
+        1,
+        -1.5
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "episode": "e1",
+      "steps": [
+        0,
+        2
+      ],
+      "critic": "v6"
+    },
+    {
+      "episode": "e1",
+      "steps": [
+        0,
+        3
+      ],
+      "critic": "v7"
+    },
+    {
+      "episode": "e2",
+      "steps": [
+        0,
+        2
+      ],
+      "critic": "v6"
+    }
+  ]
+}
